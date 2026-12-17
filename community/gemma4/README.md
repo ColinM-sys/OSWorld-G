@@ -1,6 +1,6 @@
 # OSWorld-G evaluation of Gemma 4 26B-A4B with a GUI grounding adapter
 
-**Benchmark submission created by Colin McDonough** ([ColinM-sys](https://github.com/ColinM-sys)).
+**Benchmark submission created by Colin McDonough (50words)**
 
 I’d like to contribute a self-reported result of **334/564 (59.22%)** on the original instructions in [OSWorld-G.json](https://github.com/xlang-ai/OSWorld-G/blob/main/benchmark/OSWorld-G.json).
 
